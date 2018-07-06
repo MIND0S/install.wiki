@@ -36,4 +36,8 @@ sudo ln -s /usr/bin/llvm-config-6.0 /usr/bin/llvm-config
 git clone https://github.com/halide/Halide.git
 cd Halide
 make -j
+...
+Generator test passed
+Propagate estimate test passed
+...
 ```
