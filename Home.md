@@ -18,3 +18,22 @@ wget -O - https://apt.llvm.org/llvm-snapshot.gpg.key|sudo apt-key add -
 sudo apt-get update
 sudo apt-get install clang-6.0 clang-tools-6.0 clang-6.0-doc libclang-common-6.0-dev libclang-6.0-dev libclang1-6.0 libllvm6.0 liblldb-6.0 llvm-6.0 llvm-6.0-dev llvm-6.0-doc llvm-6.0-examples llvm-6.0-runtime clang-format-6.0 python-clang-6.0 liblldb-6.0-dev lld-6.0 libfuzzer-6.0-dev
 ```
+
+### Halide on Ubuntu 18.04
+
+Install LLVM 6.0
+
+```shell
+which clang-6.0 
+#/usr/bin/clang-6.0
+sudo ln -s /usr/bin/clang-6.0 /usr/bin/clang
+sudo ln -s /usr/bin/clang++-6.0 /usr/bin/clang++
+sudo ln -s /usr/bin/llvm-config-6.0 /usr/bin/llvm-config
+
+```
+
+```shell
+git clone https://github.com/halide/Halide.git
+cd Halide
+make -j
+```
