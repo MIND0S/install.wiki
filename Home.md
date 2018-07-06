@@ -37,6 +37,21 @@ git clone https://github.com/halide/Halide.git
 cd Halide
 make -j
 ...
+IRPrinter test passed
+CodeGen_C test passed
+ir_equality_test passed
+Bounds test passed
+expr_match test passed
+deinterleave_vector test passed
+modulus_remainder test passed
+common_subexpression_elimination test passed
+Solve test passed
+Target test passed
+is_monotonic test passed
+Split predicate test passed
+Interval test passed
+Associativity test passed
+...
 Generator test passed
 Propagate estimate test passed
 ...
