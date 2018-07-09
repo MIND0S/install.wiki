@@ -61,5 +61,5 @@ Propagate estimate test passed
 ### FFTW on Ubuntu 18.04
 
 ```shell
-sudo apt-get install ocaml ocamlbuild autoconf automake indent libtool
+sudo apt-get install ocaml ocamlbuild autoconf automake indent libtool xfig transfig
 ```
